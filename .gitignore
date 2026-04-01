@@ -1,0 +1,5 @@
+__pycache__/
+.idea/
+test-results/
+report.html
+*.pyc
